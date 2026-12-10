@@ -37,6 +37,12 @@ vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, { desc = 'Open diagn
 vim.keymap.set('n', '<bs>', '"_', { desc = 'Blackhole delete' })
 vim.keymap.set('n', '<leader>ca', vim.lsp.buf.code_action, { desc = 'LSP Code Action' })
 
+-- Indent right and keep selection
+vim.keymap.set("v", "<Tab>", ">gv", { desc = "Indent selection right" })
+
+-- Indent left and keep selection (requires terminal Shift+Tab support)
+vim.keymap.set("v", "<S-Tab>", "<gv", { desc = "Indent selection left" })
+
 --vim.filetype.add {
 --  extension = {
 --    mq4 = 'mql5',
